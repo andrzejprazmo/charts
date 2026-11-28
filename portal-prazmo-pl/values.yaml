@@ -40,7 +40,9 @@ ingress:
         - path: /
           pathType: Prefix
   tls:
-    - secretName: keycloak-prazmo-tls
+    - hosts:
+        - portal.prazmo.pl
+      secretName: keycloak-prazmo-tls
 
 resources: {}
 
