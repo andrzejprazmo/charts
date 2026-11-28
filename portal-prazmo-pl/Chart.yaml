@@ -5,9 +5,9 @@ type: application
 version: 0.2.2
 appVersion: "1.0.0"
 dependencies:
-  - name: signalr-broker
+  - name: portal-prazmo-pl
     version: 0.1.0
     repository: "file://./portal"
-  - name: signalr-broker-redis
+  - name: portal-redis
     version: 0.1.1
     repository: "file://./redis"
