@@ -1,9 +1,0 @@
-dependencies:
-- name: portal-prazmo-pl
-  repository: file://./portal
-  version: 0.1.4
-- name: portal-redis
-  repository: file://./redis
-  version: 0.1.1
-digest: sha256:5658acc44f754300ce6120c9699668be6462bb07240df896d1b75db18d44ce82
-generated: "2026-11-28T17:40:51.5859363+01:00"
