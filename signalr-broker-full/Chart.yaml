@@ -1,12 +1,12 @@
 apiVersion: v2
-name: signalr-broker-full
+name: portal-prazmo-pl
 description: A Helm chart for Kubernetes
 type: application
 version: 0.1.0
 appVersion: "1.0.0"
 dependencies:
   - name: signalr-broker
-    version: 0.1.0
+    version: 0.2.0
     repository: "file://./charts/broker"
   - name: signalr-broker-redis
     version: 0.1.1
