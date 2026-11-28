@@ -41,6 +41,8 @@ spec:
               containerPort: {{ .Values.service.port }}
               protocol: TCP
           env:
+            - name: ConnectionStrings__Redis
+              value: portal-prazmo-pl-portal-redis.default.svc.cluster.local
             - name: Keycloak__Authority
               valueFrom:
                 configMapKeyRef:
