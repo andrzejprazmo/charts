@@ -39,7 +39,7 @@ ingress:
       paths:
         - path: /
           pathType: Prefix
-  tls: []
+  tls:
     - secretName: keycloak-prazmo-tls
 
 resources: {}
