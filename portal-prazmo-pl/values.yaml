@@ -6,7 +6,7 @@ replicaCount: 1
 
 image:
   repository: andrzejprazmo/portal-prazmo-pl
-  pullPolicy: IfNotPresent
+  pullPolicy: Always
   tag: "latest"
 
 imagePullSecrets: []
@@ -31,7 +31,7 @@ service:
   port: 8080
 
 ingress:
-  enabled: false
+  enabled: true
   className: "nginx"
   annotations: {}
   hosts:
