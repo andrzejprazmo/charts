@@ -66,3 +66,21 @@ volumeMounts: []
 nodeSelector: {}
 tolerations: []
 affinity: {}
+
+env:
+  ConnectionStrings__Redis: prazmo-redis.default.svc.cluster.local
+  Keycloak__Authority:
+    valueFrom:
+      configMapKeyRef:
+        name: portal-prazmo-pl-configmap
+        key: keycloak-authority
+  Keycloak__ClientId:
+    valueFrom:
+      configMapKeyRef:
+        name: portal-prazmo-pl-configmap
+        key: keycloak-client-id
+  Keycloak__ClientSecret:
+    valueFrom:
+      secretKeyRef:
+        name: portal-prazmo-pl-secret
+        key: keycloak-client-secret
