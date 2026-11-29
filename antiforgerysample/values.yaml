@@ -124,3 +124,6 @@ nodeSelector: {}
 tolerations: []
 
 affinity: {}
+
+env:
+  ConnectionStrings__Redis: prazmo-redis.default.svc.cluster.local
